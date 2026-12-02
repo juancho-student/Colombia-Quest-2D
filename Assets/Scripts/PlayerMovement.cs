@@ -15,8 +15,18 @@ public class PlayerMovement : MonoBehaviour
     // Defines the player's horizontal movement speed.
     public float moveSpeed = 5f;
 
-    // Stores the horizontal input value received from the Input System.
+    // Stores the horizontal input value received from the Input System (keyboard).
     private float horizontalMovement;
+
+    // Stores the horizontal input received from the on-screen touch buttons.
+    private float touchHorizontalMovement;
+
+    // Indicates whether a touch movement button is currently being held.
+    private bool touchMovementActive;
+
+    // Uses touch input while a touch button is held; otherwise, uses keyboard input.
+    private float CurrentHorizontalMovement =>
+        touchMovementActive ? touchHorizontalMovement : horizontalMovement;
 
     // Defines the vertical force applied when the player jumps.
     public float jumpHeight = 5f;
@@ -121,7 +131,7 @@ public class PlayerMovement : MonoBehaviour
             // This allows the Animator Controller to manage idle and running animations.
             animator.SetFloat(
                 "Horizontal",
-                Mathf.Abs(horizontalMovement)
+                Mathf.Abs(CurrentHorizontalMovement)
             );
 
             // Synchronize the grounded state with the Animator Controller.
@@ -304,7 +314,7 @@ public class PlayerMovement : MonoBehaviour
         // Apply horizontal velocity based on the current input and movement speed.
         // Preserve the existing vertical velocity to maintain gravity and jump physics.
         rb2D.linearVelocity = new Vector2(
-            horizontalMovement * moveSpeed,
+            CurrentHorizontalMovement * moveSpeed,
             rb2D.linearVelocity.y
         );
     }
@@ -357,6 +367,51 @@ public class PlayerMovement : MonoBehaviour
     }
 
 
+    // TOUCH SCREEN CONTROLS
+
+    // Starts continuous movement to the left while the left button is held.
+    public void TouchMoveLeft()
+    {
+        if (!movementEnabled || knockbackActive)
+            return;
+
+        touchMovementActive = true;
+        touchHorizontalMovement = -1f;
+    }
+
+    // Starts continuous movement to the right while the right button is held.
+    public void TouchMoveRight()
+    {
+        if (!movementEnabled || knockbackActive)
+            return;
+
+        touchMovementActive = true;
+        touchHorizontalMovement = 1f;
+    }
+
+    // Stops touch movement when the player releases a direction button.
+    public void TouchMoveStop()
+    {
+        touchHorizontalMovement = 0f;
+        touchMovementActive = false;
+    }
+
+    // Performs a jump when the on-screen jump button is pressed.
+    public void TouchJump()
+    {
+        if (!movementEnabled || knockbackActive || !isGrounded || rb2D == null)
+            return;
+
+        if (animator != null)
+            animator.SetTrigger("Jump");
+
+        rb2D.linearVelocity = new Vector2(
+            rb2D.linearVelocity.x,
+            jumpHeight
+        );
+    }
+
+
     // INTERACT WITH HISTORICAL OBSTACLES
 
     // Processes interaction input to activate the quiz associated with a nearby obstacle.
@@ -390,6 +445,8 @@ public class PlayerMovement : MonoBehaviour
         if (!movementEnabled)
         {
             horizontalMovement = 0f;
+            touchHorizontalMovement = 0f;
+            touchMovementActive = false;
 
             // Verify that the Rigidbody2D reference is available before modifying velocity.
             if (rb2D != null)
@@ -486,13 +543,13 @@ public class PlayerMovement : MonoBehaviour
     void CheckFlip()
     {
         // Skip orientation updates when there is no horizontal movement input.
-        if (horizontalMovement == 0)
+        if (CurrentHorizontalMovement == 0)
         {
             return;
         }
 
         // Determine whether the player is moving towards the right.
-        bool movingRight = horizontalMovement > 0;
+        bool movingRight = CurrentHorizontalMovement > 0;
 
         // Determine the current facing direction using the horizontal scale.
         bool facingRight = transform.localScale.x > 0;
@@ -522,6 +579,8 @@ public class PlayerMovement : MonoBehaviour
 
         // Clear horizontal input to prevent movement input from interfering with the impulse.
         horizontalMovement = 0f;
+        touchHorizontalMovement = 0f;
+        touchMovementActive = false;
 
         // Reset the current Rigidbody2D velocity before applying the knockback force.
         rb2D.linearVelocity = Vector2.zero;
