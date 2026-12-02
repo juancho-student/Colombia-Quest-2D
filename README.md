@@ -1,70 +1,94 @@
-# ColombiaQuest v2.0
+# ColombiaQuest v3.0
 
 ## Description
 
 ColombiaQuest is a 2D platformer game developed in Unity and inspired by Colombia's history, culture, and heritage.
 
-Version 2.0 expands the gameplay experience with historical challenges, new interactive elements, sound effects, and pixel-art representations of important Colombian landmarks and historical figures.
+Version 3.0 expands the adventure to two playable levels, combining historical challenges, interactive gameplay, sound effects, and pixel-art environments inspired by important Colombian locations.
 
 ## Features
 
 - Main menu and scene navigation.
-- Playable levels.
+- Two playable levels inspired by Colombian heritage.
 - Character movement and jumping.
+- Keyboard controls for desktop gameplay.
+- On-screen touch controls for touchscreen and mobile devices.
 - Collision detection and object interaction.
-- Collectible coins.
-- Obstacles and environmental hazards.
+- Collectible coins, obstacles, and environmental hazards.
 - Player life system.
 - Historical true/false quiz system.
-- Conqueror enemies with independent health systems and quiz challenges.
-- Enemy patrol mechanics.
+- Enemies with independent health systems, quiz challenges, and patrol mechanics.
 - Door unlocking system based on enemy defeat.
 - Victory screen with options to restart, return to the main menu, or continue.
 - Sound effects for gameplay events and interactions.
-- Historical pixel-art assets inspired by Cartagena.
-- Windows build.
+- Pixel-art environments inspired by Cartagena and San Agustín.
 
 ## Historical Content
 
-Level 1 takes place in Cartagena and incorporates elements of Colombian history and cultural heritage, including:
+### Level 1 – Cartagena
+
+The first level takes place in Cartagena and includes elements of Colombian history and cultural heritage:
 
 - La India Catalina.
 - Castillo de San Felipe de Barajas.
 - Historical true/false questions.
 - Interactive challenges related to Colombian history.
 
+### Level 2 – San Agustín
+
+The second level is inspired by the archaeological and cultural heritage of San Agustín, Huila. It includes:
+
+- Pixel-art environments inspired by the region's archaeological landscape.
+- An Ancestral Warrior enemy.
+- Historical true/false questions about San Agustín.
+- Interactive challenges related to Colombian heritage.
+
 ## Requirements
 
-- A Windows operating system compatible with the build.
-- All build files must be kept together in the same folder.
+- Windows operating system compatible with the Windows build.
+- For mobile or touchscreen gameplay, use a compatible mobile build on a supported device.
+- Keep all files included with a desktop build together in the same folder.
 
 ## How to Run the Game
+
+### Windows
 
 1. Download or clone this repository.
 2. If you downloaded a ZIP file, extract it to a folder.
 3. Open the Windows build folder.
-4. Run the game's .exe file.
+4. Run the game's `.exe` file.
 5. From the main menu, start the game to access the available levels.
 
-**Note:** Do not move the .exe file out of the build folder, as it requires the additional files included with it.
+**Note:** Do not move the `.exe` file out of the build folder, as it requires the additional files included with it.
+
+### Mobile / Touchscreen
+
+1. Open the mobile-compatible version of the game on a supported device.
+2. Use the on-screen buttons to move the character left or right and jump.
 
 ## Controls
 
-- Horizontal movement: Arrow keys.
+### Keyboard
+
+- Horizontal movement: Left and Right Arrow keys.
 - Jump: Spacebar.
 
-## Version 2.0 Content
+### Touchscreen / Mobile
 
-- Expanded historical content for Level 1 – Cartagena.
-- Added La India Catalina pixel-art asset.
-- Added an alternative head-turning pose for La India Catalina.
-- Added Castillo de San Felipe de Barajas pixel-art asset.
-- Updated historical quiz questions.
-- Implemented multiple gameplay sound effects.
-- Added audio feedback for correct and incorrect answers.
-- Added sound effects for player damage and defeat.
-- Added level completion sound before loading the victory scene.
-- Improved the overall audiovisual gameplay experience.
+- Move left: Left on-screen button.
+- Move right: Right on-screen button.
+- Jump: On-screen jump button.
+
+## Version 3.0 Content
+
+- Added Level 2 – San Agustín, inspired by the archaeological and cultural heritage of Huila.
+- Added the Ancestral Warrior enemy and its patrol animation.
+- Added historical true/false quiz questions about San Agustín.
+- Added new pixel-art scenery and a San Agustín-inspired portal.
+- Added on-screen touch controls for mobile and touchscreen devices.
+- Updated player movement to support touch input.
+- Integrated touch controls into both playable levels.
+- Retained the historical challenges, life system, collectibles, enemy encounters, and sound effects.
 
 ## Technologies
 
@@ -72,12 +96,13 @@ Level 1 takes place in Cartagena and incorporates elements of Colombian history 
 - C#.
 - 2D Pixel Art.
 - Unity Audio System.
+- Unity Input System.
 
 ## Project Status
 
-Current version: v2.0.
+Current version: v3.0.
 
-ColombiaQuest continues to evolve through the addition of historical content, gameplay mechanics, audiovisual improvements, and new levels.
+ColombiaQuest features two playable levels: Cartagena and San Agustín. The game supports keyboard input on desktop and on-screen touch controls on compatible touchscreen and mobile builds.
 
 ## Author
 
@@ -85,7 +110,7 @@ Juan Camilo Molina
 
 ---
 
-**ColombiaQuest v2.0 — The adventure continues through Colombia!**
+**ColombiaQuest v3.0 — Explore Colombia's history, one level at a time!**
 
 # ColombiaQuest - Instrucciones en Español
 
@@ -93,67 +118,91 @@ Juan Camilo Molina
 
 ColombiaQuest es un videojuego 2D de plataformas desarrollado en Unity e inspirado en la historia, la cultura y el patrimonio de Colombia.
 
-La versión 2.0 amplía la experiencia de juego mediante desafíos históricos, nuevos elementos interactivos, efectos de sonido y representaciones en pixel art de lugares y personajes importantes de la historia colombiana.
+La versión 3.0 amplía la aventura a dos niveles jugables, combinando desafíos históricos, elementos interactivos, efectos de sonido y escenarios en pixel art inspirados en lugares representativos de Colombia.
 
 ## Características
 
 - Menú principal y navegación entre escenas.
-- Niveles jugables.
+- Dos niveles jugables inspirados en el patrimonio colombiano.
 - Movimiento y salto del personaje.
+- Controles mediante teclado para jugar en computador.
+- Botones táctiles en pantalla para dispositivos móviles y pantallas táctiles.
 - Detección de colisiones e interacción con objetos.
-- Recolección de monedas.
-- Obstáculos y peligros del entorno.
+- Recolección de monedas, obstáculos y peligros del entorno.
 - Sistema de vidas del jugador.
 - Sistema de cuestionarios históricos de verdadero y falso.
-- Enemigos Conqueror con sistemas de vida y cuestionarios independientes.
-- Mecánicas de patrullaje de enemigos.
+- Enemigos con sistemas de vida, desafíos de preguntas y mecánicas de patrullaje.
 - Sistema de desbloqueo de puertas al derrotar enemigos.
 - Pantalla de victoria con opciones para reiniciar, regresar al menú principal o continuar.
 - Efectos de sonido asociados a diferentes acciones del juego.
-- Recursos gráficos en pixel art inspirados en la historia de Cartagena.
-- Versión exportada para Windows.
+- Escenarios en pixel art inspirados en Cartagena y San Agustín.
 
 ## Contenido histórico
 
-El nivel 1 se desarrolla en Cartagena e incorpora elementos de la historia y el patrimonio cultural colombiano, entre ellos:
+### Nivel 1 – Cartagena
+
+El primer nivel se desarrolla en Cartagena e incorpora elementos de la historia y el patrimonio cultural colombiano:
 
 - La India Catalina.
 - El Castillo de San Felipe de Barajas.
 - Preguntas históricas de verdadero y falso.
 - Desafíos interactivos relacionados con la historia de Colombia.
 
+### Nivel 2 – San Agustín
+
+El segundo nivel está inspirado en el patrimonio arqueológico y cultural de San Agustín, Huila. Incluye:
+
+- Escenarios en pixel art inspirados en el paisaje arqueológico de la región.
+- Un enemigo Guerrero Ancestral.
+- Preguntas históricas de verdadero y falso sobre San Agustín.
+- Desafíos interactivos relacionados con el patrimonio colombiano.
+
 ## Requisitos
 
-- Sistema operativo Windows compatible con la compilación.
-- Todos los archivos de la compilación deben mantenerse juntos en una misma carpeta.
+- Para la versión de Windows: un sistema operativo Windows compatible.
+- Para jugar en dispositivos móviles o pantallas táctiles: utilizar una compilación compatible con el dispositivo.
+- Los archivos incluidos en la compilación de escritorio deben mantenerse juntos en una misma carpeta.
 
 ## Cómo ejecutar el juego
+
+### Windows
 
 1. Descarga o clona este repositorio.
 2. Si descargaste un archivo ZIP, extráelo en una carpeta.
 3. Abre la carpeta de la compilación de Windows.
-4. Ejecuta el archivo .exe del juego.
+4. Ejecuta el archivo `.exe` del juego.
 5. Desde el menú principal, inicia la partida para acceder a los niveles disponibles.
 
-**Nota:** No muevas el archivo .exe fuera de la carpeta de compilación, ya que necesita los archivos adicionales que lo acompañan.
+**Nota:** No muevas el archivo `.exe` fuera de la carpeta de compilación, ya que necesita los archivos adicionales que lo acompañan.
+
+### Dispositivos móviles / pantallas táctiles
+
+1. Abre la versión compatible del juego en un dispositivo admitido.
+2. Utiliza los botones táctiles en pantalla para mover al personaje hacia la izquierda o la derecha y para saltar.
 
 ## Controles
 
-- Movimiento horizontal: teclas de dirección.
+### Teclado
+
+- Movimiento horizontal: flechas izquierda y derecha.
 - Salto: barra espaciadora.
 
-## Contenido de la versión 2.0
+### Pantallas táctiles / dispositivos móviles
 
-- Ampliación del contenido histórico del nivel 1 – Cartagena.
-- Incorporación de la India Catalina en pixel art.
-- Creación de una pose alternativa de la India Catalina con la cabeza girada.
-- Incorporación del Castillo de San Felipe de Barajas en pixel art.
-- Actualización de las preguntas de los cuestionarios históricos.
-- Implementación de múltiples efectos de sonido.
-- Efectos de audio para respuestas correctas e incorrectas.
-- Sonidos para el daño y la derrota del jugador.
-- Sonido de finalización de nivel antes de cargar la pantalla de victoria.
-- Mejoras generales en la experiencia audiovisual del videojuego.
+- Mover a la izquierda: botón izquierdo en pantalla.
+- Mover a la derecha: botón derecho en pantalla.
+- Saltar: botón de salto en pantalla.
+
+## Contenido de la versión 3.0
+
+- Incorporación del nivel 2 – San Agustín, inspirado en el patrimonio arqueológico y cultural del Huila.
+- Integración del enemigo Guerrero Ancestral y su animación de patrullaje.
+- Incorporación de preguntas históricas de verdadero y falso sobre San Agustín.
+- Creación de nuevos escenarios en pixel art y un portal inspirado en San Agustín.
+- Incorporación de botones táctiles en pantalla para dispositivos móviles y pantallas táctiles.
+- Actualización del movimiento del jugador para admitir controles táctiles.
+- Integración de los controles táctiles en los dos niveles jugables.
+- Conservación de los desafíos históricos, el sistema de vidas, los objetos coleccionables, los enfrentamientos con enemigos y los efectos de sonido.
 
 ## Tecnologías
 
@@ -161,12 +210,13 @@ El nivel 1 se desarrolla en Cartagena e incorpora elementos de la historia y el 
 - C#.
 - Pixel Art 2D.
 - Sistema de audio de Unity.
+- Unity Input System.
 
 ## Estado del proyecto
 
-Versión actual: v2.0
+Versión actual: v3.0.
 
-ColombiaQuest continúa evolucionando mediante la incorporación de contenido histórico, mecánicas de juego, mejoras audiovisuales y nuevos niveles.
+ColombiaQuest cuenta con dos niveles jugables: Cartagena y San Agustín. El videojuego permite jugar mediante teclado en computador y mediante botones táctiles en las compilaciones compatibles con dispositivos móviles o pantallas táctiles.
 
 ## Autor
 
@@ -174,4 +224,4 @@ Juan Camilo Molina
 
 ---
 
-**ColombiaQuest v2.0 — ¡La aventura continúa recorriendo Colombia!**
+**ColombiaQuest v3.0 — ¡Explora la historia de Colombia, nivel a nivel!**
