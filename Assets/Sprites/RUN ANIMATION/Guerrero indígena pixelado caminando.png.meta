@@ -1,0 +1,366 @@
+fileFormatVersion: 2
+guid: 762040f17e29cd44c8291e3e05075c54
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8285380030588903501
+    second: "Guerrero ind\xEDgena pixelado caminando_0"
+  - first:
+      213: 6798580973544245336
+    second: "Guerrero ind\xEDgena pixelado caminando_1"
+  - first:
+      213: 3977137121643031992
+    second: "Guerrero ind\xEDgena pixelado caminando_2"
+  - first:
+      213: 5805757172600889284
+    second: "Guerrero ind\xEDgena pixelado caminando_3"
+  - first:
+      213: 7371904528634429329
+    second: "Guerrero ind\xEDgena pixelado caminando_4"
+  - first:
+      213: 3239202434415238386
+    second: "Guerrero ind\xEDgena pixelado caminando_5"
+  - first:
+      213: -3932337013550577610
+    second: "Guerrero ind\xEDgena pixelado caminando_6"
+  - first:
+      213: -4121307614070239879
+    second: "Guerrero ind\xEDgena pixelado caminando_7"
+  - first:
+      213: 6320716754380483501
+    second: "Guerrero ind\xEDgena pixelado caminando_8"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Guerrero ind\xEDgena pixelado caminando_0"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 39
+        width: 596
+        height: 669
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40ed507d359bf270800000000000000
+      internalID: 8285380030588903501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Guerrero ind\xEDgena pixelado caminando_1"
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 51
+        width: 363
+        height: 616
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85885d00069695e50800000000000000
+      internalID: 6798580973544245336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Guerrero ind\xEDgena pixelado caminando_2"
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 653
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd6d8ee321a13730800000000000000
+      internalID: 3977137121643031992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Guerrero ind\xEDgena pixelado caminando_3"
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 25
+        width: 614
+        height: 675
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf5d056361329050800000000000000
+      internalID: 5805757172600889284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Guerrero ind\xEDgena pixelado caminando_4"
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 79
+        width: 538
+        height: 623
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f395b5c144e4660800000000000000
+      internalID: 7371904528634429329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Guerrero ind\xEDgena pixelado caminando_5"
+      rect:
+        serializedVersion: 2
+        x: 2113
+        y: 246
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc96eab375f3fc20800000000000000
+      internalID: 3239202434415238386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Guerrero ind\xEDgena pixelado caminando_6"
+      rect:
+        serializedVersion: 2
+        x: 2049
+        y: 137
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638823212588d69c0800000000000000
+      internalID: -3932337013550577610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Guerrero ind\xEDgena pixelado caminando_7"
+      rect:
+        serializedVersion: 2
+        x: 2051
+        y: 136
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d0b358f8c2ec6c0800000000000000
+      internalID: -4121307614070239879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Guerrero ind\xEDgena pixelado caminando_8"
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 85
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab65b64662b7b750800000000000000
+      internalID: 6320716754380483501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Guerrero ind\xEDgena pixelado caminando_0": 8285380030588903501
+      "Guerrero ind\xEDgena pixelado caminando_1": 6798580973544245336
+      "Guerrero ind\xEDgena pixelado caminando_2": 3977137121643031992
+      "Guerrero ind\xEDgena pixelado caminando_3": 5805757172600889284
+      "Guerrero ind\xEDgena pixelado caminando_4": 7371904528634429329
+      "Guerrero ind\xEDgena pixelado caminando_5": 3239202434415238386
+      "Guerrero ind\xEDgena pixelado caminando_6": -3932337013550577610
+      "Guerrero ind\xEDgena pixelado caminando_7": -4121307614070239879
+      "Guerrero ind\xEDgena pixelado caminando_8": 6320716754380483501
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

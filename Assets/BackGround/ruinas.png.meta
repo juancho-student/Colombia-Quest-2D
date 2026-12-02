@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: 06dfbb24f37fbf543b3f748e10152516
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9100601246085866137
+    second: ruinas_0
+  - first:
+      213: 7471230880389738259
+    second: ruinas_1
+  - first:
+      213: -4786717869525985849
+    second: ruinas_2
+  - first:
+      213: -9017331631072767932
+    second: ruinas_3
+  - first:
+      213: -3859195658511376395
+    second: ruinas_4
+  - first:
+      213: -1435887940368455322
+    second: ruinas_5
+  - first:
+      213: 1500237227407236894
+    second: ruinas_6
+  - first:
+      213: -1629360940737600164
+    second: ruinas_7
+  - first:
+      213: -1392004810201963198
+    second: ruinas_8
+  - first:
+      213: -2257629538908667338
+    second: ruinas_9
+  - first:
+      213: 3844429630795475218
+    second: ruinas_10
+  - first:
+      213: 3228197190974987670
+    second: ruinas_11
+  - first:
+      213: -3440041603522022451
+    second: ruinas_12
+  - first:
+      213: -3002657775417944488
+    second: ruinas_13
+  - first:
+      213: 3681028553243036304
+    second: ruinas_14
+  - first:
+      213: -422943404006125042
+    second: ruinas_15
+  - first:
+      213: -3244662506274563594
+    second: ruinas_16
+  - first:
+      213: -7198312619477029318
+    second: ruinas_17
+  - first:
+      213: -7203582095840436869
+    second: ruinas_18
+  - first:
+      213: -7193490649702313195
+    second: ruinas_19
+  - first:
+      213: -3277661278698367461
+    second: ruinas_20
+  - first:
+      213: -3633486682730093902
+    second: ruinas_21
+  - first:
+      213: -8279529602065798777
+    second: ruinas_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ruinas_0
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 389
+        width: 328
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d139c326b24b180800000000000000
+      internalID: -9100601246085866137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_1
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 457
+        width: 90
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f2f84c6e42fa760800000000000000
+      internalID: 7471230880389738259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_2
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 535
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c593e27579229db0800000000000000
+      internalID: -4786717869525985849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_3
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 531
+        width: 175
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440930c48a00cd280800000000000000
+      internalID: -9017331631072767932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_4
+      rect:
+        serializedVersion: 2
+        x: 2521
+        y: 531
+        width: 175
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff13b7def1617ac0800000000000000
+      internalID: -3859195658511376395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_5
+      rect:
+        serializedVersion: 2
+        x: 2723
+        y: 535
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6692211a683b21ce0800000000000000
+      internalID: -1435887940368455322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_6
+      rect:
+        serializedVersion: 2
+        x: 2860
+        y: 457
+        width: 90
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1fdc6a4fc9e1d410800000000000000
+      internalID: 1500237227407236894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_7
+      rect:
+        serializedVersion: 2
+        x: 3035
+        y: 389
+        width: 328
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55607c6bd85369e0800000000000000
+      internalID: -1629360940737600164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_8
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 506
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245e642100b9eace0800000000000000
+      internalID: -1392004810201963198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_9
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 496
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6328be255e94ba0e0800000000000000
+      internalID: -2257629538908667338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_10
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 513
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219ec8b61682a5530800000000000000
+      internalID: 3844429630795475218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_11
+      rect:
+        serializedVersion: 2
+        x: 2701
+        y: 513
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d5af0dd3cdccc20800000000000000
+      internalID: 3228197190974987670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_12
+      rect:
+        serializedVersion: 2
+        x: 2719
+        y: 496
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3318143648240d0800000000000000
+      internalID: -3440041603522022451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_13
+      rect:
+        serializedVersion: 2
+        x: 3767
+        y: 506
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856162a79aa6456d0800000000000000
+      internalID: -3002657775417944488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 4000
+        height: 509
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a0f1c57f3a51330800000000000000
+      internalID: 3681028553243036304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_15
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 459
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02de140737612af0800000000000000
+      internalID: -422943404006125042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_16
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 458
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9d97934a4a8f2d0800000000000000
+      internalID: -3244662506274563594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_17
+      rect:
+        serializedVersion: 2
+        x: 3947
+        y: 458
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e2cd59fc47a1c90800000000000000
+      internalID: -7198312619477029318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_18
+      rect:
+        serializedVersion: 2
+        x: 3952
+        y: 459
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d1113004cb70c90800000000000000
+      internalID: -7203582095840436869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_19
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 389
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5135669ed569b2c90800000000000000
+      internalID: -7193490649702313195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_20
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 402
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16912dce686382d0800000000000000
+      internalID: -3277661278698367461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_21
+      rect:
+        serializedVersion: 2
+        x: 3027
+        y: 402
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2a2c3fc13439dc0800000000000000
+      internalID: -3633486682730093902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ruinas_22
+      rect:
+        serializedVersion: 2
+        x: 3511
+        y: 389
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789698991b3391d80800000000000000
+      internalID: -8279529602065798777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ruinas_0: -9100601246085866137
+      ruinas_1: 7471230880389738259
+      ruinas_10: 3844429630795475218
+      ruinas_11: 3228197190974987670
+      ruinas_12: -3440041603522022451
+      ruinas_13: -3002657775417944488
+      ruinas_14: 3681028553243036304
+      ruinas_15: -422943404006125042
+      ruinas_16: -3244662506274563594
+      ruinas_17: -7198312619477029318
+      ruinas_18: -7203582095840436869
+      ruinas_19: -7193490649702313195
+      ruinas_2: -4786717869525985849
+      ruinas_20: -3277661278698367461
+      ruinas_21: -3633486682730093902
+      ruinas_22: -8279529602065798777
+      ruinas_3: -9017331631072767932
+      ruinas_4: -3859195658511376395
+      ruinas_5: -1435887940368455322
+      ruinas_6: 1500237227407236894
+      ruinas_7: -1629360940737600164
+      ruinas_8: -1392004810201963198
+      ruinas_9: -2257629538908667338
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
