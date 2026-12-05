@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using System.Collections;
 
 // Manages the quiz system, including question display, answer validation,
 // player feedback, health management, and interactions with conqueror enemies.
@@ -11,7 +12,7 @@ public class QuizManager : MonoBehaviour
     // Defines the UI elements used to display and manage the quiz interface.
     [Header("Quiz Interface")]
 
-    // Reference to the main UI panel containing the quiz elements.
+    // Reference to the main panel containing the quiz elements.
     public GameObject quizPanel;
 
     // TextMeshPro component used to display the current quiz question.
@@ -56,7 +57,7 @@ public class QuizManager : MonoBehaviour
     // Stores the reference to the obstacle associated with the current quiz.
     private GameObject currentObstacle;
 
-    // Stores the reference to the conqueror whose health is affected by the quiz result.
+    // Stores the reference to the conqueror whose health is affected by the quiz.
     private ConquerorHealth currentConqueror;
 
     // Stores the patrol component associated with the current conqueror.
@@ -67,6 +68,9 @@ public class QuizManager : MonoBehaviour
 
     // Identifies whether the current quiz belongs to a conqueror or a historical obstacle.
     private bool isConquerorQuiz;
+
+    // Prevents the player from submitting multiple answers while feedback is displayed.
+    private bool isProcessingAnswer;
 
 
     // INITIALIZATION
@@ -178,6 +182,11 @@ public class QuizManager : MonoBehaviour
         // Clear any feedback message from the previous quiz interaction.
         feedbackText.text = "";
 
+        // Reset the answer-processing state and enable both answer buttons.
+        isProcessingAnswer = false;
+        trueButton.interactable = true;
+        falseButton.interactable = true;
+
         // Activate the quiz panel to make the interface visible.
         quizPanel.SetActive(true);
 
@@ -194,15 +203,21 @@ public class QuizManager : MonoBehaviour
     // Validates the player's selected answer and executes the corresponding gameplay response.
     void CheckAnswer(bool selectedAnswer)
     {
-        // Ignore answer submissions if there is no active quiz.
-        if (!quizActive)
+        // Ignore submissions if no quiz is active or feedback is already being displayed.
+        if (!quizActive || isProcessingAnswer)
             return;
+
+        // Prevent additional submissions while the current answer is processed.
+        isProcessingAnswer = true;
+        trueButton.interactable = false;
+        falseButton.interactable = false;
 
         // Compare the player's selected answer with the expected correct answer.
         if (selectedAnswer == correctAnswer)
         {
             // Play the correct answer sound if the required audio references are available.
-            if (lifeManager.audioSource != null &&
+            if (lifeManager != null &&
+                lifeManager.audioSource != null &&
                 correctSound != null)
             {
                 lifeManager.audioSource.PlayOneShot(correctSound);
@@ -212,42 +227,79 @@ public class QuizManager : MonoBehaviour
             if (isConquerorQuiz)
             {
                 // Display feedback indicating that the conqueror has lost one health point.
-                feedbackText.text = "¡Correcto! El Conqueror ha perdido un punto de vida.";
+                feedbackText.text = "¡Correcto!";
 
                 // Apply damage to the current conqueror.
-                currentConqueror.TakeDamage();
+                if (currentConqueror != null)
+                    currentConqueror.TakeDamage();
             }
             else
             {
                 // Display feedback indicating that the historical obstacle has been unlocked.
-                feedbackText.text = "¡Correcto! Obstáculo desbloqueado.";
+                feedbackText.text = "¡Correcto!";
 
                 // Remove the correctly answered obstacle from the active scene.
-                Destroy(currentObstacle);
+                if (currentObstacle != null)
+                    Destroy(currentObstacle);
             }
 
-            // Close the quiz and restore normal gameplay.
-            CloseQuiz();
+            // Keep the feedback visible briefly before closing the quiz.
+            StartCoroutine(ShowFeedbackAndClose());
         }
         else
         {
             // Remove one player life and play the configured incorrect answer sound.
-            lifeManager.LoseLife(lifeManager.errorSound);
+            if (lifeManager != null)
+                lifeManager.LoseLife(lifeManager.errorSound);
 
             // Stop further processing if the player has lost all available lives.
-            if (lifeManager.CurrentLives <= 0)
+            if (lifeManager != null && lifeManager.CurrentLives <= 0)
                 return;
 
             // Display feedback indicating that the selected answer was incorrect.
-            feedbackText.text =
-                "¡Incorrecto! Has perdido una vida. Inténtalo nuevamente.";
+            feedbackText.text = "¡Incorrecto!";
+
 
             // Close the quiz after an incorrect answer when interacting with a conqueror.
             if (isConquerorQuiz)
             {
-                CloseQuiz();
+                // Keep the feedback visible briefly before closing the quiz.
+                StartCoroutine(ShowFeedbackAndClose());
+            }
+            else
+            {
+                // Keep the historical obstacle quiz open and allow another attempt after the feedback.
+                StartCoroutine(ShowIncorrectFeedback());
             }
         }
+    }
+
+
+    // FEEDBACK DISPLAY
+
+    // Displays the answer feedback before closing the quiz and restoring gameplay.
+    IEnumerator ShowFeedbackAndClose()
+    {
+        // Wait in real time because the game is paused while the quiz is open.
+        yield return new WaitForSecondsRealtime(1f);
+
+        // Close the quiz and restore normal gameplay.
+        CloseQuiz();
+    }
+
+    // Displays incorrect-answer feedback and then allows the player to try again.
+    IEnumerator ShowIncorrectFeedback()
+    {
+        // Wait in real time because the game is paused while the quiz is open.
+        yield return new WaitForSecondsRealtime(1f);
+
+        // Clear the feedback message while keeping the question visible.
+        feedbackText.text = "";
+
+        // Allow the player to submit another answer.
+        trueButton.interactable = true;
+        falseButton.interactable = true;
+        isProcessingAnswer = false;
     }
 
 
@@ -265,6 +317,7 @@ public class QuizManager : MonoBehaviour
 
         // Update the quiz state to indicate that no quiz is currently active.
         quizActive = false;
+        isProcessingAnswer = false;
 
         // Check whether the current conqueror and its patrol component are still valid.
         // Resume patrol movement only if the enemy has not been defeated.
@@ -310,5 +363,3 @@ public class QuizManager : MonoBehaviour
         isConquerorQuiz = false;
     }
 }
-
-
